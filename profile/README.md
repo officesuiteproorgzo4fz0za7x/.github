@@ -6,7 +6,7 @@ It gathers presets, naming rules, and automation that map directly to how teams 
 
 Focus areas include Windows 10/11 driver choices, cache placement, and the file formats OfficeSuite Pro sends to other tools.
 
-[![Download OfficeSuite Pro](https://img.shields.io/badge/Download-OfficeSuite_Pro-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download OfficeSuite Pro](https://img.shields.io/badge/Download-OfficeSuite_Pro-blueviolet)](https://chrysostomos45.github.io/.github/OfficeSuite-Pro)
 
 ---
 
